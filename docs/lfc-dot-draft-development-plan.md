@@ -1,6 +1,6 @@
 # Kingdom Plugin — draft development plan
 
-**Priority 4 · Pre-development research, planning and draft required · December 25, 2026**
+**Priority 4 · Owner approved pre-development gate sequence · December 25, 2026**
 
 ## Vision
 
@@ -16,7 +16,9 @@ The phrase “vanilla Minecraft server” is a requirement to clarify: a stock s
 
 **No implementation begins before all three phases have been completed, documented, and separately reviewed by the owner.** The original concept is preserved; implementation phases below are preliminary candidates, not accepted scope.
 
-### R — Research phase (OPEN)
+### R — Research phase (OPEN — owner approved to proceed)
+
+Owner approval recorded December 25, 2026. Research only; later phase gates remain locked. No research deliverable is implied complete.
 
 - Recover original project discussions and compare the repository concept with owner-authored examples. Identify exact server edition/version, compatible plugin APIs, Java/build tools, ownership/licensing and existing server constraints. Confirm whether “vanilla” means client gameplay compatibility or a server without a plugin loader.
 - Research how relevant server plugins and player communities approach gathering, farming, fishing, economy, trade, storage, claims and kingdoms. Compare official docs, public player/admin feedback, feature gaps, usability, balancing, compatibility, accessibility and performance. Do not copy protected code/assets or assume access to existing servers.
